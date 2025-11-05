@@ -33,7 +33,7 @@ public class ScheduleService {
 
 
 // Runs every day at 7:00 AM
-@Scheduled(cron = "20 17  * * * ?" , zone = "Asia/Kolkata")
+@Scheduled(cron = "0 0 7 * * ?", zone = "Asia/Kolkata")
     public void sendDailyWeatherReports() throws JSONException {
         System.out.println("hi"+ LocalDateTime.now());
         log.info("Weather report job triggered at {}", LocalDateTime.now());
